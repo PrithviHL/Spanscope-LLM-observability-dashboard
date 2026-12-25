@@ -166,3 +166,7 @@ shows what's a stand-in and what's next.
 Without sign-in enabled, anyone who can reach the server can send it data, so
 self-hosted copies should run on localhost or a trusted network, or turn on
 sign-in.
+
+## Author
+
+Built by [Prithvi Halagere Lokesha](https://prithvihl.github.io) · [GitHub](https://github.com/PrithviHL) · [LinkedIn](https://www.linkedin.com/in/prithvihl/)
