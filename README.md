@@ -156,7 +156,7 @@ process.
 
 A working, tested prototype: the ingest server, web app, ClickHouse storage,
 optional sign-in and the pipeline all run, with 58 TypeScript tests, 4
-ClickHouse integration tests and 30 Python tests in CI. The pipeline can score
+ClickHouse integration tests and 36 Python tests in CI. The pipeline can score
 traces with built-in heuristics or with DeepEval / RAGAS judged by Claude. Not
 built yet from the design brief: running the pipeline's evals and alerts on
 ingested data, Alertmanager integration, and per-user data separation.
